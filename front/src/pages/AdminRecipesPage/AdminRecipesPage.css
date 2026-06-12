@@ -1,12 +1,12 @@
 .admin-recipes-page {
   min-height: 80vh;
   padding: 2rem 1rem;
-  color: #fff;
+  color: var(--quaternary-color);
 }
 
 .admin-recipes-message {
   padding: 2rem;
-  color: #fff;
+  color: var(--quaternary-color);
   text-align: center;
 }
 
@@ -15,8 +15,8 @@
   margin: 0 auto 2rem;
   padding: 2rem;
   border-radius: 1rem;
-  background-color: #111;
-  border: 1px solid rgba(243, 201, 105, 0.25);
+  background-color: var(--bg);
+  border: 1px solid var(--gold-light-border);
   display: flex;
   justify-content: space-between;
   gap: 1.5rem;
@@ -24,13 +24,13 @@
 }
 
 .admin-recipes-header h1 {
-  color: #f3c969;
+  color: var(--gold-light);
   margin: 0 0 1rem;
 }
 
 .admin-recipes-header p {
   margin: 0;
-  color: #f5f5f5;
+  color: var(--off-white);
   line-height: 1.5;
 }
 
@@ -42,8 +42,8 @@
 
 .admin-recipes-header-actions a {
   text-decoration: none;
-  background-color: #f3c969;
-  color: #111;
+  background-color: var(--gold-light);
+  color: var(--bg);
   font-weight: bold;
   padding: 0.8rem 1rem;
   border-radius: 0.5rem;
@@ -55,8 +55,8 @@
   margin: 0 auto;
   overflow-x: auto;
   border-radius: 1rem;
-  background-color: #111;
-  border: 1px solid rgba(243, 201, 105, 0.25);
+  background-color: var(--bg);
+  border: 1px solid var(--gold-light-border);
 }
 
 .admin-recipes-table {
@@ -69,16 +69,16 @@
 .admin-recipes-table td {
   padding: 1rem;
   text-align: left;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid var(--white-08);
 }
 
 .admin-recipes-table th {
-  color: #f3c969;
+  color: var(--gold-light);
   font-weight: bold;
 }
 
 .admin-recipes-table td {
-  color: #f5f5f5;
+  color: var(--off-white);
 }
 
 .recipe-state {
@@ -91,17 +91,17 @@
 
 .recipe-state.pending {
   background-color: #735c1d;
-  color: #fff;
+  color: var(--quaternary-color);
 }
 
 .recipe-state.approved {
-  background-color: #1d6b3a;
-  color: #fff;
+  background-color: var(--success);
+  color: var(--quaternary-color);
 }
 
 .recipe-state.rejected {
-  background-color: #8b1e1e;
-  color: #fff;
+  background-color: var(--danger);
+  color: var(--quaternary-color);
 }
 
 .admin-recipes-actions {
@@ -125,13 +125,13 @@
 }
 
 .admin-recipes-actions a {
-  background-color: #f3c969;
-  color: #111;
+  background-color: var(--gold-light);
+  color: var(--bg);
 }
 
 .admin-recipes-actions .validate-button {
-  background-color: #1d6b3a;
-  color: #fff;
+  background-color: var(--success);
+  color: var(--quaternary-color);
 }
 
 .admin-recipes-actions .validate-button:disabled {
@@ -140,8 +140,8 @@
 }
 
 .admin-recipes-actions .danger-button {
-  background-color: #8b1e1e;
-  color: #fff;
+  background-color: var(--danger);
+  color: var(--quaternary-color);
 }
 
 @media screen and (max-width: 800px) {
