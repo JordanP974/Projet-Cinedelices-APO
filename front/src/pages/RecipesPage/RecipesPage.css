@@ -19,7 +19,7 @@
 /* Encadré de la barre de filtres */
 .recipes-sidebar {
   background: #464646b6;       /* fond semi-transparent sombre */
-  border: 2px solid #d4a017;  /* bordure dorée caractéristique du thème */
+  border: 2px solid var(--quinary-color);  /* bordure dorée caractéristique du thème */
   border-radius: 16px;
   padding: 1rem;
   width: 100%;        /* prend toute la largeur sur mobile */

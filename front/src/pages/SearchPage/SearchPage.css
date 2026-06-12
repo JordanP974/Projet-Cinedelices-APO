@@ -18,7 +18,7 @@
 }
 
 .SearchPage > p strong {
-  color: #d4a017;
+  color: var(--quinary-color);
 }
 
 .SearchPage-loading,
@@ -51,10 +51,10 @@
 
   gap: 0.8rem 1.5rem;
 
-  background: rgba(26, 26, 26, 0.603);
-  border: 2px solid #d4a017;
+  background: var(--overlay-dark);
+  border: 2px solid var(--quinary-color);
   border-radius: 16px;
-  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 30px var(--shadow-soft);
   backdrop-filter: blur(9.5px);
 
   overflow: hidden;

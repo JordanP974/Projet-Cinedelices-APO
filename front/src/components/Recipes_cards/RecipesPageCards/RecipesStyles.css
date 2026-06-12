@@ -44,7 +44,7 @@
 .RecipesPCard:hover {
   transform: translateY(-6px);
 
-  border-color: #d4a017;
+  border-color: var(--quinary-color);
 
   box-shadow:
     0 10px 40px rgba(0, 0, 0, 0.35),
@@ -140,7 +140,7 @@
 /* Hover text */
 .RecipesPCard:hover h3,
 .RecipesPCard:hover h4 {
-  color: #d4a017;
+  color: var(--quinary-color);
 }
 
 .Content-Type{
